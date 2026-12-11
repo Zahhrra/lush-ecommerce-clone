@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+.handwritten {
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.custom-scroll::-webkit-scrollbar-button {
+  display: none;
+}
+
+@keyframes waveMove {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-20px); }
+}
+
+.animate-wave {
+  animation: waveMove 3s ease-in-out infinite alternate;
+}
+
+@keyframes waveUpDown {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@layer utilities {
+  .animate-waveUpDown {
+    animation: waveUpDown 4s ease-in-out infinite;
+    transform-origin: center bottom;
+  }
+}
